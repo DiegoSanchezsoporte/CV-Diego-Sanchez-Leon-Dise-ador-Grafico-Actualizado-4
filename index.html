@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>EDIT ME — Diseñador/a Gráfico/a & UI/UX | Portfolio</title>
+    <meta name="description"
+        content="Portfolio bilingüe (ES/EN) de Diseño Gráfico, UI/UX y Motion (AI): branding, redes sociales, prototipos Figma y videos." />
+    <meta name="keywords"
+        content="Graphic Designer, UI/UX Designer, Branding, Social Media Design, Figma, Adobe Photoshop, Adobe Illustrator, Motion Graphics, AI Design, Remote Designer, Portfolio" />
+    <meta name="author" content="DIEGO SANCHEZ LEON" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="EDIT ME — Diseñador/a Gráfico/a & UI/UX" />
+    <meta property="og:description"
+        content="Branding • Social Media • UI/UX • Motion (AI). Portafolio y CV listo para reclutadores y clientes." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./project-01.jpg" />
+
+    <link rel="icon" href="./avatar.png" />
+    <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body data-theme="photo">
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#top" aria-label="Ir al inicio">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span class="brand-name">EDIT ME</span>
+            </a>
+
+            <nav class="header-actions" aria-label="Controles">
+                <div class="segmented" role="group" aria-label="Idioma">
+                    <button class="seg-btn" type="button" data-lang="es" aria-pressed="true">ES</button>
+                    <button class="seg-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+
+                <div class="segmented" role="group" aria-label="Versión">
+                    <button class="seg-btn" type="button" data-theme="photo" aria-pressed="true">
+                        <span data-i18n="theme.photo">Foto</span>
+                    </button>
+                    <button class="seg-btn" type="button" data-theme="avatar" aria-pressed="false">
+                        <span data-i18n="theme.avatar">Avatar</span>
+                    </button>
+                    <button class="seg-btn" type="button" data-theme="corporate" aria-pressed="false">
+                        <span data-i18n="theme.corporate">Corporativo</span>
+                    </button>
+                </div>
+
+                <a class="btn btn-ghost" href="CV.pdf" download>
+                    <span data-i18n="cta.download">Descargar CV</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- HERO -->
+        <section class="hero" id="top">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="pill" data-i18n="hero.pill">Disponible para proyectos y ofertas</p>
+
+                    <h1 class="hero-title">
+                        <span class="hero-name">EDIT ME: Tu Nombre Apellido</span>
+                        <span class="hero-role" data-i18n="hero.role">
+                            Diseñador/a Gráfico/a & UI/UX Designer | Branding • Social Media • Motion (AI)
+                        </span>
+                    </h1>
+
+                    <p class="hero-sub" data-i18n="hero.sub">
+                        Diseño piezas que convierten: identidad de marca, campañas para redes, interfaces UI/UX en Figma
+                        y motion/video con IA.
+                    </p>
+
+                    <div class="hero-meta">
+                        <div class="meta-item">
+                            <span class="meta-label" data-i18n="meta.locationLabel">Ubicación</span>
+                            <span class="meta-value">EDIT ME: Santiago, Chile (o remoto)</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label" data-i18n="meta.modeLabel">Modalidad</span>
+                            <span class="meta-value" data-i18n="meta.modeValue">Remoto / Híbrido</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label" data-i18n="meta.expLabel">Experiencia</span>
+                            <span class="meta-value">EDIT ME: 2–4 años</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-ctas">
+                        <a class="btn btn-primary" href="#portfolio">
+                            <span data-i18n="cta.portfolio">Ver portafolio</span>
+                        </a>
+                        <a class="btn btn-soft" href="#contact">
+                            <span data-i18n="cta.contact">Contactar</span>
+                        </a>
+                        <button class="btn btn-ghost" type="button" id="copyAtsBtn" aria-label="Copiar CV ATS">
+                            <span data-i18n="cta.copyAts">Copiar CV ATS</span>
+                        </button>
+                    </div>
+
+                    <div class="chips" aria-label="Keywords">
+                        <span class="chip">Branding</span>
+                        <span class="chip">Figma</span>
+                        <span class="chip">UI</span>
+                        <span class="chip">UX</span>
+                        <span class="chip">Adobe</span>
+                        <span class="chip">Motion</span>
+                        <span class="chip">AI</span>
+                        <span class="chip">Social Media</span>
+                    </div>
+                </div>
+
+                <div class="hero-media" aria-label="Imagen principal">
+                    <div class="media-card">
+                        <img id="heroImage" src="./profile.jpg" alt="Foto profesional (placeholder) — EDIT ME" />
+                        <div class="media-badge" data-i18n="hero.mediaBadge">Portfolio • CV • ATS</div>
+                    </div>
+                    <div class="social-row" aria-label="Enlaces">
+                        <a class="icon-link" href="#" target="_blank" rel="noreferrer"
+                            aria-label="LinkedIn (placeholder)">in</a>
+                        <a class="icon-link" href="#" target="_blank" rel="noreferrer"
+                            aria-label="Behance (placeholder)">Be</a>
+                        <a class="icon-link" href="#" target="_blank" rel="noreferrer"
+                            aria-label="Dribbble (placeholder)">Dr</a>
+                        <a class="icon-link" href="#" target="_blank" rel="noreferrer"
+                            aria-label="GitHub (placeholder)">GH</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-head">
+                    <h2 data-i18n="about.title">Sobre mí</h2>
+                    <p data-i18n="about.lead">
+                        Combino diseño y estrategia: estética + claridad + conversión. Trabajo con procesos iterativos y
+                        entregables listos para producción.
+                    </p>
+                </div>
+
+                <div class="card-grid">
+                    <article class="card">
+                        <h3 data-i18n="about.focusTitle">Enfoque</h3>
+                        <p data-i18n="about.focusText">
+                            Branding consistente, contenido que vende y experiencias UI/UX fáciles de usar. Motion/Video
+                            con IA para acelerar producción y tests creativos.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3 data-i18n="about.processTitle">Proceso</h3>
+                        <p data-i18n="about.processText">
+                            Brief → investigación → concepto → diseño → iteración → handoff. Documentación clara para
+                            equipos y clientes.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3 data-i18n="about.toolsTitle">Herramientas</h3>
+                        <p data-i18n="about.toolsText">
+                            Figma (Auto Layout, componentes, prototipos), Adobe (Ps/Ai/Id), Canva, After
+                            Effects/Premiere (opcional), IA generativa para mockups, copy y motion.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section section-muted" id="skills">
+            <div class="container">
+                <div class="section-head">
+                    <h2 data-i18n="skills.title">Habilidades</h2>
+                    <p data-i18n="skills.lead">Pensadas para ATS: keywords claras, sin adornos innecesarios.</p>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-block">
+                        <h3 data-i18n="skills.hard">Hard skills</h3>
+                        <ul class="tag-list">
+                            <li>Branding</li>
+                            <li>Logo Design</li>
+                            <li>Visual Identity</li>
+                            <li>Social Media Design</li>
+                            <li>UI Design</li>
+                            <li>UX</li>
+                            <li>Wireframes</li>
+                            <li>Prototyping</li>
+                            <li>Design Systems</li>
+                            <li>Figma</li>
+                            <li>Adobe Photoshop</li>
+                            <li>Adobe Illustrator</li>
+                            <li>InDesign</li>
+                            <li>Motion Graphics</li>
+                            <li>Video Editing</li>
+                            <li>AI Tools</li>
+                            <li>Content Strategy</li>
+                            <li>Typography</li>
+                            <li>Grid Systems</li>
+                            <li>Color Theory</li>
+                            <li>Handoff</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-block">
+                        <h3 data-i18n="skills.soft">Soft skills</h3>
+                        <ul class="tag-list">
+                            <li data-i18n="skills.soft1">Comunicación con stakeholders</li>
+                            <li data-i18n="skills.soft2">Gestión de tiempos</li>
+                            <li data-i18n="skills.soft3">Pensamiento crítico</li>
+                            <li data-i18n="skills.soft4">Trabajo remoto</li>
+                            <li data-i18n="skills.soft5">Iteración con feedback</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="section" id="services">
+            <div class="container">
+                <div class="section-head">
+                    <h2 data-i18n="services.title">Servicios</h2>
+                    <p data-i18n="services.lead">Paquetes diseñados para resultados: claridad, consistencia y
+                        conversión.</p>
+                </div>
+
+                <div class="card-grid">
+                    <article class="card">
+                        <h3 data-i18n="services.brandingTitle">Branding & Identidad</h3>
+                        <ul class="bullets">
+                            <li data-i18n="services.branding1">Logo + sistema visual</li>
+                            <li data-i18n="services.branding2">Manual de marca</li>
+                            <li data-i18n="services.branding3">Papelería y mockups</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <h3 data-i18n="services.socialTitle">Diseño para RRSS</h3>
+                        <ul class="bullets">
+                            <li data-i18n="services.social1">Posts, stories, covers</li>
+                            <li data-i18n="services.social2">Ads y banners</li>
+                            <li data-i18n="services.social3">Plantillas editables</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <h3 data-i18n="services.uiuxTitle">UI/UX</h3>
+                        <ul class="bullets">
+                            <li data-i18n="services.uiux1">Wireframes & prototipos en Figma</li>
+                            <li data-i18n="services.uiux2">UI kit / Design system</li>
+                            <li data-i18n="services.uiux3">Handoff para desarrollo</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <h3 data-i18n="services.printTitle">Editorial & Impresión</h3>
+                        <ul class="bullets">
+                            <li data-i18n="services.print1">Flyers, catálogos, brochures</li>
+                            <li data-i18n="services.print2">Packaging básico</li>
+                            <li data-i18n="services.print3">PDFs listos para imprenta</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <h3 data-i18n="services.motionTitle">Motion/Video + IA</h3>
+                        <ul class="bullets">
+                            <li data-i18n="services.motion1">Logo animation / intro</li>
+                            <li data-i18n="services.motion2">Reels y videos cortos</li>
+                            <li data-i18n="services.motion3">Assets generados con IA (mockups/variantes)</li>
+                        </ul>
+                    </article>
+
+                    <article class="card card-accent">
+                        <h3 data-i18n="services.fastTitle">Entrega rápida</h3>
+                        <p data-i18n="services.fastText">
+                            Trabajo por sprints: 48–72h para primeras propuestas (según alcance). Ideal para campañas y
+                            urgencias.
+                        </p>
+                        <a class="btn btn-primary" href="#pricing">
+                            <span data-i18n="cta.seePlans">Ver planes</span>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PORTFOLIO -->
+        <section class="section section-muted" id="portfolio">
+            <div class="container">
+                <div class="section-head">
+                    <h2 data-i18n="portfolio.title">Portafolio</h2>
+                    <p data-i18n="portfolio.lead">Casos de ejemplo (EDIT ME): reemplaza textos e imágenes cuando crees
+                        tus links reales.</p>
+                </div>
+
+                <div class="filter-row" role="group" aria-label="Filtros de portafolio">
+                    <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true"
+                        data-i18n="portfolio.filterAll">Todos</button>
+                    <button class="filter-btn" type="button" data-filter="branding" aria-pressed="false"
+                        data-i18n="portfolio.filterBranding">Branding</button>
+                    <button class="filter-btn" type="button" data-filter="social" aria-pressed="false"
+                        data-i18n="portfolio.filterSocial">RRSS</button>
+                    <button class="filter-btn" type="button" data-filter="uiux" aria-pressed="false"
+                        data-i18n="portfolio.filterUIUX">UI/UX</button>
+                    <button class="filter-btn" type="button" data-filter="motion" aria-pressed="false"
+                        data-i18n="portfolio.filterMotion">Motion/AI</button>
+                </div>
+
+                <div id="portfolioGrid" class="portfolio-grid" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section class="section" id="experience">
+            <div class="container">
+                <div class="section-head">
+                    <h2 data-i18n="exp.title">Experiencia</h2>
+                    <p data-i18n="exp.lead">Estructura ATS-friendly: cargo, empresa, fechas, logros medibles.</p>
+                </div>
+
+                <div class="timeline">
+                    <article class="timeline-item">
+                        <div class="timeline-meta">
+                            <span class="timeline-role">EDIT ME: Freelance Designer</span>
+                            <span class="timeline-dates">2023 — Presente</span>
+                        </div>
+                        <p class="timeline-org">EDIT ME: Clientes PyME / Startups</p>
+                        <ul class="bullets">
+                            <li data-i18n="exp.item1">Diseño de identidad y piezas RRSS, mejorando consistencia visual
+                                (placeholder).</li>
+                            <li data-i18n="exp.item2">Prototipos UI/UX en Figma para landing/pages (placeholder).</li>
+                            <li data-i18n="exp.item3">Entrega por sprints y handoff ordenado para equipos (placeholder).
+                            </li>
+                        </ul>
+                    </article>
+
+                    <article class="timeline-item">
+                        <div class="timeline-meta">
+                            <span class="timeline-role">EDIT ME: UI/UX Project (Demo)</span>
+                            <span class="timeline-dates">2022 — 2023</span>
+                        </div>
+                        <p class="timeline-org">EDIT ME: Caso de estudio</p>
+                        <ul class="bullets">
+                            <li data-i18n="exp.item4">Rediseño de flujo de conversión y pantallas clave (placeholder).
+                            </li>
+                            <li data-i18n="exp.item5">Sistema de componentes básico y guías de estilo (placeholder).
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="section section-muted" id="education">
+            <div class="container">
+                <div class="section-head">
+                    <h2 data-i18n="edu.title">Educación & Certificaciones</h2>
+                    <p data-i18n="edu.lead">EDIT ME: agrega tu institución y cursos reales.</p>
+                </div>
+
+                <div class="card-grid">
+                    <article class="card">
+                        <h3>EDIT ME: Diseño Gráfico</h3>
+                        <p>EDIT ME: Instituto / Universidad — 20XX</p>
+                    </article>
+                    <article class="card">
+                        <h3>EDIT ME: UI/UX (Figma)</h3>
+                        <p>EDIT ME: Curso / Certificación — 20XX</p>
+                    </article>
+                    <article class="card">
+                        <h3>EDIT ME: Motion / Video + IA</h3>
+                        <p>EDIT ME: Curso — 20XX</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING -->
+        <section class="section" id="pricing">
+            <div class="container">
+                <div class="section-head">
+                    <h2 data-i18n="pricing.title">Planes</h2>
+                    <p data-i18n="pricing.lead">Diseñados para clientes y fácil lectura para reclutadores (qué haces +
+                        cómo entregas).</p>
+                </div>
+
+                <div class="pricing-grid">
+                    <article class="price-card">
+                        <h3>Starter — RRSS</h3>
+                        <p class="price" data-i18n="pricing.from">Desde</p>
+                        <div class="price-amount">EDIT ME: $XX / mes</div>
+                        <ul class="bullets">
+                            <li data-i18n="pricing.s1">12–20 piezas (posts/stories)</li>
+                            <li data-i18n="pricing.s2">2 formatos de ads</li>
+                            <li data-i18n="pricing.s3">1 plantilla editable</li>
+                        </ul>
+                        <a class="btn btn-soft" href="#contact"><span data-i18n="cta.quote">Cotizar</span></a>
+                    </article>
+
+                    <article class="price-card is-featured">
+                        <div class="ribbon" data-i18n="pricing.popular">Más elegido</div>
+                        <h3>Pro — Branding</h3>
+                        <p class="price" data-i18n="pricing.from">Desde</p>
+                        <div class="price-amount">EDIT ME: $XX</div>
+                        <ul class="bullets">
+                            <li data-i18n="pricing.p1">Logo + sistema visual</li>
+                            <li data-i18n="pricing.p2">Mini manual de marca</li>
+                            <li data-i18n="pricing.p3">10 assets + mockups</li>
+                        </ul>
+                        <a class="btn btn-primary" href="#contact"><span data-i18n="cta.book">Agendar</span></a>
+                    </article>
+
+                    <article class="price-card">
+                        <h3>Premium — UI/UX + Motion (AI)</h3>
+                        <p class="price" data-i18n="pricing.from">Desde</p>
+                        <div class="price-amount">EDIT ME: $XX</div>
+                        <ul class="bullets">
+                            <li data-i18n="pricing.m1">3–5 pantallas + prototipo</li>
+                            <li data-i18n="pricing.m2">UI kit básico</li>
+                            <li data-i18n="pricing.m3">1 video corto / animación</li>
+                        </ul>
+                        <a class="btn btn-soft" href="#contact"><span data-i18n="cta.quote">Cotizar</span></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section section-muted" id="contact">
+            <div class="container">
+                <div class="section-head">
+                    <h2 data-i18n="contact.title">Contacto</h2>
+                    <p data-i18n="contact.lead">Respondo rápido. Envíame el brief o la oferta y te devuelvo
+                        propuesta/portafolio.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <form class="card form" id="contactForm" novalidate>
+                        <label>
+                            <span data-i18n="contact.name">Nombre</span>
+                            <input type="text" name="name" autocomplete="name" required />
+                        </label>
+
+                        <label>
+                            <span data-i18n="contact.email">Email</span>
+                            <input type="email" name="email" autocomplete="email" required />
+                        </label>
+
+                        <label>
+                            <span data-i18n="contact.type">¿Qué necesitas?</span>
+                            <select name="type" required>
+                                <option value="" data-i18n="contact.pick">Selecciona una opción</option>
+                                <option value="branding" data-i18n="portfolio.filterBranding">Branding</option>
+                                <option value="social" data-i18n="portfolio.filterSocial">RRSS</option>
+                                <option value="uiux" data-i18n="portfolio.filterUIUX">UI/UX</option>
+                                <option value="motion" data-i18n="portfolio.filterMotion">Motion/AI</option>
+                            </select>
+                        </label>
+
+                        <label>
+                            <span data-i18n="contact.message">Mensaje</span>
+                            <textarea name="message" rows="5" required
+                                placeholder="EDIT ME: Cuéntame objetivos, plazos y referencias."></textarea>
+                        </label>
+
+                        <button class="btn btn-primary" type="submit">
+                            <span data-i18n="contact.send">Enviar</span>
+                        </button>
+
+                        <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+                    </form>
+
+                    <aside class="card contact-aside">
+                        <h3 data-i18n="contact.quickTitle">Contacto rápido</h3>
+                        <p class="muted" data-i18n="contact.quickText">EDIT ME: agrega tu email y WhatsApp reales.</p>
+
+                        <div class="contact-lines">
+                            <div class="line">
+                                <span class="k">Email</span>
+                                <span class="v">EDIT ME: tuemail@dominio.com</span>
+                            </div>
+                            <div class="line">
+                                <span class="k">WhatsApp</span>
+                                <span class="v">EDIT ME: +56 9 XXXX XXXX</span>
+                            </div>
+                            <div class="line">
+                                <span class="k">LinkedIn</span>
+                                <span class="v">EDIT ME: linkedin.com/in/tuusuario</span>
+                            </div>
+                        </div>
+
+                        <div class="aside-ctas">
+                            <a class="btn btn-soft" href="#portfolio"><span data-i18n="cta.portfolio">Ver
+                                    portafolio</span></a>
+                            <button class="btn btn-ghost" type="button" id="copyAtsBtn2">
+                                <span data-i18n="cta.copyAts">Copiar CV ATS</span>
+                            </button>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODAL -->
+        <dialog class="modal" id="projectModal" aria-label="Detalle de proyecto">
+            <div class="modal-inner">
+                <button class="modal-close" type="button" id="modalClose" aria-label="Cerrar">×</button>
+                <div class="modal-body" id="modalBody"></div>
+            </div>
+        </dialog>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p class="muted">
+                <span>© </span><span id="year"></span>
+                <span> — </span><span class="brand-name">EDIT ME</span>
+                <span> • </span><span data-i18n="footer.note">Portafolio y CV optimizado para reclutadores y
+                    clientes.</span>
+            </p>
+            <p class="muted small" data-i18n="footer.micro">
+                Consejo ATS: para postulaciones, usa el “ATS Export” (resume-ats.txt) en PDF/DOCX simple.
+            </p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

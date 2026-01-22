@@ -1,0 +1,49 @@
+DIEGO SANCHEZ LEON
+Graphic Designer & UI/UX Designer | Branding • Social Media • Motion (AI)
+Email: tuemail@dominio.com | Phone: +56 9 XXXX XXXX
+LinkedIn: linkedin.com/in/tuusuario | Portfolio: (Your GitHub/Netlify URL)
+Location: Santiago, Chile (Available for Remote/Hybrid)
+
+PROFESSIONAL SUMMARY
+Creative and results-oriented Graphic & UI/UX Designer with over 3 years of experience in brand identity development, social media strategy, and digital product design. Expert in Figma and Adobe Creative Suite, with a strong focus on high-conversion visual assets and motion graphics accelerated by AI tools. Proven track record of delivering high-quality design sprints and seamless handoffs for cross-functional teams.
+
+CORE SKILLS
+- Design: Branding, Visual Identity, UI/UX Design, Wireframing, Prototyping, Design Systems.
+- Production: Social Media Assets, Motion Graphics, Video Editing, Print/Editorial Design.
+- Strategy: Brand Guidelines, Content Strategy, Ad Optimization, Stakeholder Management.
+- Tools: Figma, Photoshop, Illustrator, InDesign, After Effects, Premiere Pro, Generative AI.
+
+WORK EXPERIENCE
+
+Freelance Graphic & UI/UX Designer | Self-Employed
+Santiago, Chile (Remote) | Jan 2023 - Present
+- Designed and executed full brand identities for 10+ startups, improving brand recognition by an average of 40%.
+- Developed high-fidelity UI/UX prototypes in Figma for web and mobile applications, reducing development rework by 25%.
+- Produced over 100+ high-engagement social media assets and video reels using AI-driven workflows, increasing client engagement by 30%.
+- Collaborated directly with stakeholders to translate business goals into cohesive visual systems.
+
+UI/UX Case Study Designer | Freelance Project
+Jan 2022 - Dec 2022
+- Led the complete redesign of a booking platform, focusing on conversion flow and usability.
+- Created a basic design system and component library in Figma to ensure visual consistency.
+- Conducted user research and iterative prototyping based on feedback, resulting in a 15% improvement in estimated task completion rates.
+
+KEY PROJECTS
+- Coffee Shop Branding: Full identity system, logo design, color palette, and brand guidelines.
+- 20-Asset Social Pack: Developed a modular social media template system for easy content scaling.
+- AI-Enhanced Motion Reel: Created a set of logo animations and short-form videos using AI motion tools.
+
+EDUCATION
+Bachelor of Graphic Design
+Institution Name, Year of Graduation (e.g., 2020)
+
+CERTIFICATIONS
+- UI/UX Design Specialization (Figma) - Platform/Year
+- Advanced Motion Graphics & AI - Platform/Year
+
+LANGUAGES
+- Spanish: Native
+- English: Professional Working Proficiency (Bilingual Website available)
+
+---
+TECHNICAL ATS NOTE: This document is optimized for parsing. For the interactive version, visit (Your Deploy URL).
